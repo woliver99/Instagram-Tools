@@ -1,6 +1,6 @@
 # 🧹 UnLikeIt | Take Back Control of Your Instagram
 
-[![Version](https://img.shields.io/badge/Release-v1.0.0-8a3ab9?style=for-the-badge&logo=instagram)](https://github.com/vigneshrapaka/unlikeit) [![Status](https://img.shields.io/badge/Status-Stable-00d26a?style=for-the-badge)](https://github.com/vigneshrapaka/unlikeit) [![License](https://img.shields.io/badge/License-Non--Commercial-red?style=for-the-badge)](LICENSE) [![Safety](https://img.shields.io/badge/Safety-Humanized_Algorthims-f09433?style=for-the-badge)](https://github.com/vigneshrapaka/unlikeit)
+[![Version](https://img.shields.io/badge/Release-v1.0.1-8a3ab9?style=for-the-badge&logo=instagram)](https://github.com/vigneshrapaka/unlikeit) [![Status](https://img.shields.io/badge/Status-Stable-00d26a?style=for-the-badge)](https://github.com/vigneshrapaka/unlikeit) [![License](https://img.shields.io/badge/License-Non--Commercial-red?style=for-the-badge)](LICENSE) [![Safety](https://img.shields.io/badge/Safety-Humanized_Algorthims-f09433?style=for-the-badge)](https://github.com/vigneshrapaka/unlikeit)
 
 > **Your history is their product. Let's delete it.**
 >
