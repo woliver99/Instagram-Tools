@@ -1,0 +1,199 @@
+#ig-tools-cleaner-panel {
+  --ui-font: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --ui-glass: rgba(28, 28, 32, 0.9);
+  --ui-border: 1px solid rgba(255, 255, 255, 0.1);
+  --ui-highlight: rgba(255, 255, 255, 0.15);
+  --ios-blue: #2997ff;
+  --ios-green: #30d158;
+  --ios-red: #ff453a;
+  --ios-text: #f5f5f7;
+  --ios-text-muted: #86868b;
+
+  position: fixed;
+  top: 30px;
+  right: 30px;
+  width: 340px;
+  background: var(--ui-glass);
+  -webkit-backdrop-filter: blur(40px) saturate(180%);
+  backdrop-filter: blur(40px) saturate(180%);
+  border: var(--ui-border);
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+  z-index: 2147483647;
+  font-family: var(--ui-font);
+  color: var(--ios-text);
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  font-size: 13px;
+  overflow: hidden;
+  letter-spacing: -0.01em;
+}
+#ig-tools-cleaner-panel .ui-head {
+  padding: 14px 20px;
+  background: rgba(255, 255, 255, 0.02);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+#ig-tools-cleaner-panel .ui-title {
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: -0.01em;
+  color: var(--ios-text);
+}
+#ig-tools-cleaner-panel .ui-badge {
+  background: rgba(41, 151, 255, 0.2);
+  color: var(--ios-blue);
+  padding: 3px 8px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 600;
+  margin-left: 8px;
+}
+#ig-tools-cleaner-panel .ui-ctrls span {
+  cursor: pointer;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 12px;
+  margin-left: 8px;
+  transition: 0.2s;
+  color: var(--ios-text-muted);
+}
+#ig-tools-cleaner-panel .ui-ctrls span:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+#ig-tools-cleaner-panel .ui-body {
+  padding: 20px;
+}
+#ig-tools-cleaner-panel .ui-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+#ig-tools-cleaner-panel .ui-card {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 14px;
+  padding: 14px;
+  text-align: center;
+  border: var(--ui-border);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+#ig-tools-cleaner-panel .ui-card-val {
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: 2px;
+}
+#ig-tools-cleaner-panel .ui-card-lbl {
+  font-size: 11px;
+  color: var(--ios-text-muted);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+#ig-tools-cleaner-panel .ui-log-box {
+  height: 100px;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  padding: 12px;
+  font-family: "SF Mono", Menlo, monospace;
+  font-size: 11px;
+  overflow-y: auto;
+  color: #a0a0a0;
+  border: var(--ui-border);
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column-reverse;
+}
+#ig-tools-cleaner-panel .ui-log-item {
+  margin-bottom: 5px;
+  padding-bottom: 3px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+#ig-tools-cleaner-panel .log-info {
+  color: #5ac8fa;
+}
+#ig-tools-cleaner-panel .log-success {
+  color: var(--ios-green);
+}
+#ig-tools-cleaner-panel .log-warn {
+  color: #ffd60a;
+}
+#ig-tools-cleaner-panel .log-err {
+  color: var(--ios-red);
+}
+#ig-tools-cleaner-panel .ui-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #d0d0d0;
+}
+#ig-tools-cleaner-panel select,
+#ig-tools-cleaner-panel input {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  color: #ffffff !important;
+  padding: 6px 12px;
+  border-radius: 8px;
+  outline: none;
+  width: 100px;
+  text-align: right;
+  font-weight: 500;
+  font-family: var(--ui-font);
+  transition: 0.2s;
+}
+#ig-tools-cleaner-panel select:hover,
+#ig-tools-cleaner-panel input:hover {
+  background: rgba(255, 255, 255, 0.15) !important;
+}
+#ig-tools-cleaner-panel option {
+  background: #222;
+  color: #fff;
+}
+#ig-tools-cleaner-panel button#btn-main {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background: #fff;
+  color: #000;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 13px;
+  letter-spacing: -0.01em;
+}
+#ig-tools-cleaner-panel button#btn-main:active {
+  transform: scale(0.97);
+  opacity: 0.9;
+}
+#ig-tools-cleaner-panel button#btn-main:hover {
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.15);
+}
+#ig-tools-cleaner-panel button#btn-main.active {
+  background: rgba(255, 69, 58, 0.15);
+  color: var(--ios-red);
+  border: 1px solid rgba(255, 69, 58, 0.4);
+}
+#ig-tools-cleaner-panel button#btn-main.active:hover {
+  background: rgba(255, 69, 58, 0.25);
+  color: #fff;
+  border-color: transparent;
+}
+#ig-tools-cleaner-panel .ui-log-box::-webkit-scrollbar {
+  width: 4px;
+}
+#ig-tools-cleaner-panel .ui-log-box::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 2px;
+}
